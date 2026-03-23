@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Bài 2: Check dữ liệu</title>
+<script>
+function validate() {
+    var n1 = document.getElementById("num1").value.trim();
+    var n2 = document.getElementById("num2").value.trim();
+
+    if (n1 === "" || n2 === "") {
+        alert("Cả hai ô dữ liệu phải được nhập!");
+        return false; 
+    }
+
+    if (n1 === n2) {
+        alert("Hai giá trị không được giống nhau!");
+        return false; 
+    }
+
+    alert("Dữ liệu hợp lệ!"); 
+    return true;
+}
+</script>
+</head>
+<body>
+<h2>Bài 2: Check dữ liệu</h2>
+
+<form onsubmit="return validate()" method="get">
+    Nhập số: <input type="text" id="num1" /><br><br>
+    Lặp lại: <input type="text" id="num2" /><br><br>
+    <input type="submit" value="Submit" />
+</form>
+
+</body>
+</html>

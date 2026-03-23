@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tính tuổi</title>
+</head>
+<body>
+    <script language="JavaScript">
+        var D = new Date();
+        var NamSinh, NamHienTai;
+        NamHienTai = D.getFullYear(); // Lấy năm hiện tại (getFullYear thay vì getYear)
+        
+        do {
+            NamSinh = prompt("Bạn sinh năm bao nhiêu? : ", "");
+        } while (parseInt(NamSinh) > NamHienTai); // Yêu cầu nhập lại nếu năm sinh lớn hơn năm hiện tại
+        
+        var tuoi = NamHienTai - parseInt(NamSinh); // Tính tuổi
+        alert("Tuổi của bạn bây giờ là: " + tuoi);
+    </script>
+</body>
+</html>

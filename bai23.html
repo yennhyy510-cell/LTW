@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Tính thành tiền</title>
+<script>
+function tinhThanhTien() {
+    var soLuong = document.getElementsByName("SoLuong")[0].value;
+    var donGia = document.getElementsByName("DonGia")[0].value;
+    var thanhTienInput = document.getElementsByName("ThanhTien")[0];
+
+    // Chuyển sang số, nếu không phải số thì gán 0
+    var soLuongNum = parseFloat(soLuong) || 0;
+    var donGiaNum = parseFloat(donGia) || 0;
+
+    thanhTienInput.value = soLuongNum * donGiaNum;
+}
+</script>
+</head>
+<body style="font-family:arial;background-color:lavender">
+<h1>Bạn hãy nhập vào số lượng và giá:</h1>
+
+<p>Số lượng: <input name="SoLuong" onkeyup="tinhThanhTien()"></p>
+<p>Đơn giá: <input name="DonGia" onkeyup="tinhThanhTien()"></p>
+<p>Thành tiền: <input name="ThanhTien" readonly> USD</p>
+
+</body>
+</html>

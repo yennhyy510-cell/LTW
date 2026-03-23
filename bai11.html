@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sắp xếp mảng</title>
+</head>
+<body>
+    <script language="JavaScript">
+        var SoLuong, x;
+        var DS = new Array(); // Khai báo mảng DS, không giới hạn số phần tử
+
+        SoLuong = prompt("Bạn cần nhập bao nhiêu người: ", 5); // Nhập số lượng người
+        for (var i = 0; i < SoLuong; i++) {
+            DS[i] = prompt("Nhập vào họ tên: ", ""); // Nhập tên vào mảng
+        }
+
+        // Sắp xếp danh sách theo vần Alphabet
+        DS.sort();
+
+        // Hiển thị danh sách đã sắp xếp
+        document.write("<h1>Danh sách đã sắp xếp là:</h1>");
+        for (x in DS) {
+            document.write(DS[x]);
+            document.write("<br>"); // Xuống dòng sau mỗi tên
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Di chuyển chuột</title>
+<style>
+#thongbao {
+    margin-top: 10px;
+    font-weight: bold;
+    color: blue;
+}
+</style>
+<script>
+function hienThiThongBao(msg) {
+    document.getElementById('thongbao').innerText = msg;
+}
+</script>
+</head>
+<body style="font-family:arial">
+
+<input type="text" name="HoTen" onmousemove="hienThiThongBao('Chuột trong textbox');" placeholder="Nhập họ tên"><br><br>
+
+<input type="button" value="Gửi" onmousemove="hienThiThongBao('Chuột trong nút Gửi');"><br><br>
+
+<input type="radio" name="GioiTinh" onmousemove="hienThiThongBao('Chuột trong Nam');"> Nam <br>
+<input type="radio" name="GioiTinh" onmousemove="hienThiThongBao('Chuột trong Nữ');"> Nữ <br>
+
+<div id="thongbao">Thông báo sẽ hiển thị ở đây khi di chuyển chuột</div>
+
+</body>
+</html>

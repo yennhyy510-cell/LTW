@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Đăng nhập Vinaphone (Demo)</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+form {
+    background-color: #fff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    width: 300px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0 16px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+.error {
+    color: red;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+</style>
+<script>
+function kiemTraDangNhap() {
+    var username = document.getElementById('username').value.trim();
+    var password = document.getElementById('password').value.trim();
+    var errorDiv = document.getElementById('error');
+
+    if (username === "" || password === "") {
+        errorDiv.innerText = "Vui lòng nhập đầy đủ Username và Password!";
+        return false; // Ngăn form submit
+    }
+
+    // Nếu hợp lệ, xóa thông báo lỗi
+    errorDiv.innerText = "";
+    return true; // Cho phép form submit
+}
+</script>
+</head>
+<body>
+
+<form action="https://vinaphone.vn/account/login" method="post" onsubmit="return kiemTraDangNhap();">
+    <h2>Đăng nhập Vinaphone</h2>
+    <div id="error" class="error"></div>
+    <label for="username">User Name:</label>
+    <input type="text" id="username" name="username" placeholder="Nhập username">
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" placeholder="Nhập mật khẩu">
+
+    <!-- Thông tin phụ, ẩn -->
+    <input type="hidden" name="id" value="0">
+    <input type="hidden" name="language" value="vi">
+
+    <input type="submit" value="Đăng nhập">
+</form>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Thay đổi màu nền</title>
+    <script>
+        function DoiMau() {
+            var select = document.getElementsByName("Mau")[0];
+            document.body.style.backgroundColor = select.value;
+        }
+    </script>
+</head>
+<body>
+    <p>Bạn hãy chọn màu nền:</p>
+    <select name="Mau" onchange="DoiMau();">
+        <option value="red">Màu đỏ</option>
+        <option value="blue">Màu xanh</option>
+        <option value="brown">Màu nâu</option>
+        <option value="lavender">Màu xanh nhạt</option>
+    </select>
+</body>
+</html>

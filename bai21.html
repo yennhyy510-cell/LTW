@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Đếm số ký tự</title>
+<script>
+function KiemTra() {
+    var txt = document.getElementsByName("NoiDung")[0];
+    var soKyTu = document.getElementsByName("SoKyTu")[0];
+    
+    var length = txt.value.length;
+    
+    if(length > 200) {
+        alert("Bạn đã gõ quá số ký tự cho phép!");
+        txt.value = txt.value.substring(0, 200); // Giới hạn 200 ký tự
+        length = 200;
+    }
+    
+    soKyTu.value = length;
+}
+</script>
+</head>
+<body style="font-family:arial">
+<p>Số ký tự đã gõ: <input type="text" name="SoKyTu" readonly></p>
+<textarea name="NoiDung" cols="50" rows="10" onkeyup="KiemTra();"></textarea>
+</body>
+</html>
